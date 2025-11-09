@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogar - Labirinto Perdido</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="js/jogo.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>MazeGame</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="desenvolvedores.html">Desenvolvedores</a></li>
+                <li><a href="jogo.html">Como Jogar</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="game-area">
+        <section class="instrucoes">
+            <h2>Como Jogar</h2>
+            <ul>
+                <li><strong>W / ↑</strong> - mover para cima</li>
+                <li><strong>A / ←</strong> - mover para a esquerda</li>
+                <li><strong>S / ↓</strong> - mover para baixo</li>
+                <li><strong>D / →</strong> - mover para a direita</li>
+                <li><strong>SpaceBar</strong> - atacar</li>
+                <li><strong>Mouse</strong> - mirar</li>
+            </ul>
+            <p><strong><h2>Objetivo:</h2></strong> Chegue ao final do labirinto sem ser encostado pelos inimigos. | Ao completar uma fase, automaticamente avança para a próxima.</p>
+        </section>
+
+        <section class="area-canvas">
+            <button id="btnStart" onclick="window.location.href='Projeto/MazeGame.html'">Jogar</button>
+        </section>
+    </main>
+</body>
+</html>

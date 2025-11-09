@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MazeGame</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="scoreboard">
+        <h1 id="game-title"> Maze Game</h1>
+        <p id="score-display">Inimigos derrotados: 0</p>
+        <div id="life-container"></div>
+    </div>
+    
+    <canvas id="game-canvas" width="500" height="500"></canvas>
+    
+    <div id="game-message" class="hidden-message">
+        
+    </div>
+
+    <div id="victory-screen" class="hidden">
+        <h1>🎉 Parabéns! 🎉</h1>
+        <h1>🏆 Você venceu todas as fases!</h1><br>
+        <button onclick="restartGame()">Jogar Novamente</button>
+    </div>
+
+    <div id="gameover-screen" class="overlay hidden">
+        <h1>💀 Game Over </h1>
+        <h2>Você foi derrotado!</h2>
+        <button onclick="restartGame()">Tentar Novamente</button>
+    </div>
+
+    <div id="transition-screen" class="overlay hidden">
+        <h1 id="transition-text">Fase 2</h1>
+    </div>
+
+    <div id="respawn-screen" class="hidden">
+        <div class="respawn-text">Recomeçando...</div>
+    </div>
+    <br>
+    <a href="../jogo.html">Voltar</a>
+    <script src="script.js"></script>
+
+</body>
+</html>

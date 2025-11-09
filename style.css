@@ -1,0 +1,103 @@
+body {
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: #0A0714;
+    color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #222;
+    padding: 15px 0;
+    text-align: center;
+    border-bottom: 3px solid #01C4E7;
+}
+
+header h1 {
+    margin: 0;
+    color: #01C4E7;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #00FFFF;
+}
+
+main {
+    padding: 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #222;
+    border-top: 3px solid #01C4E7;
+}
+
+h2, h3 {
+    color: #01C4E7;
+}
+
+.dev-card {
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 15px 0;
+    box-shadow: 0px 0px 10px 0px #01C4E7;
+}
+
+.dev-card img{
+    display: flex;
+    border-radius: 10px;
+    border: solid 4px #01C4E7;
+}
+
+.area-canvas {
+    text-align: center;
+    margin-top: 30px;
+}
+
+#btnStart {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    zoom:2;
+    margin-top: 10px;
+    padding: 10px 20px;
+    border: none;
+    background-color: #01C4E7;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#btnStart:hover {
+    background-color: #01C4E7;
+    box-shadow: 0px 0px 10px 0px #00FFFF;
+}
+
+.jogo {
+    margin: auto;
+    text-align: center;
+}
+
+canvas{
+    background-color: white;
+}
